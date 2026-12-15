@@ -1,4 +1,4 @@
-/* PokoCraft 1.0.2 — crafting never consumes materials, and can optionally
+/* PokoCraft 1.0.3 — crafting never consumes materials, and can optionally
  * work with an empty bag.
  *
  * Hooks (Modtopia take_over). The manifest maps them per game version; the
@@ -85,6 +85,6 @@ MT_EXPORT int mod_init(const MtHost *host, MtMod *mod) {
             return MT_ERR;
         }
     }
-    H->log(M, MT_LOG_INFO, "pokocraft 1.0.2 ready");
+    H->log(M, MT_LOG_INFO, "pokocraft 1.0.3 ready");
     return MT_OK;
 }

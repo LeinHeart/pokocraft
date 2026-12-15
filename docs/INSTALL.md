@@ -27,28 +27,28 @@ The app puts the `.pkmod` in the right place for you.
 
 ## Install by hand
 
-1. Download `pokocraft-1.0.2.pkmod` from the
+1. Download `pokocraft-1.0.3.pkmod` from the
    [latest release](https://github.com/LeinHeart/pokocraft/releases/latest).
 2. Check the download (optional but recommended). In PowerShell, in the folder
    where you saved the file:
 
    ```powershell
-   Get-FileHash .\pokocraft-1.0.2.pkmod -Algorithm SHA256
+   Get-FileHash .\pokocraft-1.0.3.pkmod -Algorithm SHA256
    ```
 
    The hash must match the SHA-256 in the release notes.
 
-3. Copy `pokocraft-1.0.2.pkmod` into the `mods` folder of your Recompia install
+3. Copy `pokocraft-1.0.3.pkmod` into the `mods` folder of your Recompia install
    (the folder next to `pkp.ini`).
 4. Start the game. If Modtopia asks whether to allow PokoCraft, allow it.
 
 ## Check that it loaded
 
-- The app's mod list shows **PokoCraft 1.0.2**.
+- The app's mod list shows **PokoCraft 1.0.3**.
 - `pkp.log`, in the Recompia folder, contains the line:
 
   ```
-  pokocraft 1.0.2 ready
+  pokocraft 1.0.3 ready
   ```
 
 If the line is missing, the mod was not loaded: check the `mods` folder, and
@@ -72,7 +72,7 @@ materials for. It should complete, and your bag should not change.
 
 ## Uninstall
 
-Delete `pokocraft-1.0.2.pkmod` from the `mods` folder (or uninstall it from the
+Delete `pokocraft-1.0.3.pkmod` from the `mods` folder (or uninstall it from the
 app). No game files were changed, so nothing else needs undoing.
 
 If your install keeps per-mod settings, you can also delete PokoCraft's settings
@@ -85,10 +85,10 @@ The file is not in Recompia's `mods` folder, or Modtopia is not installed.
 
 **The game still says you don't have enough materials.**
 Turn **Bypass Requirements** on in the mod settings. If it is already on, check
-that the game is version 3.0.0 and that the loaded version is 1.0.2.
+that the game is version 3.0.0 and that the loaded version is 1.0.3.
 
 **Nothing changes at all.**
-Check `pkp.log` for `PokoCraft 1.0.2 ready`. If it is missing, the mod is not
+Check `pkp.log` for `pokocraft 1.0.3 ready`. If it is missing, the mod is not
 loaded. A game update also breaks the hook addresses; install a PokoCraft
 release for your game version.
 

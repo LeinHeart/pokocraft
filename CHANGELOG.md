@@ -4,6 +4,14 @@ Fork of [MelianLuthien/pokocraft](https://github.com/MelianLuthien/pokocraft),
 maintained by [LeinHeart](https://github.com/LeinHeart). Builds are published on
 this repository's [releases page](https://github.com/LeinHeart/pokocraft/releases).
 
+## 1.0.3
+
+- Rebuilt and republished by this fork. Works with **Pokopia 3.0.0** and
+  **2.0.1** on Recompia 0.25.4 and later, on **Windows x64**.
+- No changes to how the mod behaves; same hooks as 1.0.2.
+- Builds ship from this repository's
+  [releases page](https://github.com/LeinHeart/pokocraft/releases).
+
 ## 1.0.2
 
 - Works with **Pokopia 3.0.0** (build `24b7f2793553d9d274609fdd0db4b90f`) on
