@@ -60,7 +60,7 @@ You need **Recompia 0.25.4 or later** with **Modtopia**, and **Pokopia 3.0.0**
 (`76a489f3bd3642fa5e18bd83d32c98ba`) is still covered by the same package, on a
 Recompia old enough to run it. **No Linux / Steam Deck build is published yet.**
 
-1. Download `pokocraft-1.0.3.pkmod` from this fork's
+1. Download `pokocraft-1.0.3a.pkmod` from this fork's
    [releases page](https://github.com/LeinHeart/pokocraft/releases/latest).
 2. Copy it into Recompia's `mods` folder.
 3. Start the game and set **Bypass Requirements** in the mod's settings.
