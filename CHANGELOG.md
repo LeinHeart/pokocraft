@@ -4,6 +4,12 @@ Fork of [MelianLuthien/pokocraft](https://github.com/MelianLuthien/pokocraft),
 maintained by [LeinHeart](https://github.com/LeinHeart). Builds are published on
 this repository's [releases page](https://github.com/LeinHeart/pokocraft/releases).
 
+## 1.0.4
+
+- Version bump for the Modtopia listing under the new id
+  `pokocraft_updated_by_leinheart1688`.
+- No changes to how the mod behaves; same hooks and addresses as 1.0.3a.
+
 ## 1.0.3a
 
 - Mod `id` changed to `pokocraft_updated_by_leinheart1688` and the version to
