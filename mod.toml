@@ -1,6 +1,6 @@
 id = "pokocraft_updated_by_leinheart1688"
 name = "PokoCraft"
-version = "1.0.3a"
+version = "1.0.4"
 authors = ["MelianLuthien", "Leinheart1688"]
 description = "Crafting never consumes materials, and can optionally work with an empty bag. Code mod, no game files included."
 license = "MIT"
